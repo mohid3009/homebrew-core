@@ -136,10 +136,10 @@ class Gstreamer < Formula
     depends_on "freetype"
     depends_on "icu4c@79" # for skia
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libva"
     depends_on "libxdamage"
     depends_on "libxv"
-    depends_on "mesa"
     depends_on "pulseaudio"
     depends_on "wayland"
     depends_on "zlib-ng-compat"
